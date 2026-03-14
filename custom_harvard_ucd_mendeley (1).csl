@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0" class="in-text" default-locale="en-GB">
+  <info>
+    <title>Custom Harvard (UCD Guide Inspired)</title>
+    <id>http://www.zotero.org/styles/custom-harvard-ucd</id>
+    <link href="http://www.zotero.org/styles/harvard1" rel="independent-parent"/>
+    <author>
+      <name>Generated for Mendeley Upload</name>
+    </author>
+    <category citation-format="author-date"/>
+    <updated>2026-03-14T00:00:00+00:00</updated>
+  </info>
+
+  <macro name="author">
+    <names variable="author">
+      <name form="long" and="text" delimiter=", "/>
+      <et-al term="et-al"/>
+    </names>
+  </macro>
+
+  <macro name="title">
+    <text variable="title" font-style="italic"/>
+  </macro>
+
+  <macro name="publisher">
+    <group delimiter=": ">
+      <text variable="publisher-place"/>
+      <text variable="publisher"/>
+    </group>
+  </macro>
+
+  <macro name="issued">
+    <date variable="issued">
+      <date-part name="year"/>
+    </date>
+  </macro>
+
+  <citation>
+    <layout prefix="(" suffix=")" delimiter="; ">
+      <group delimiter=", ">
+        <text macro="author"/>
+        <text macro="issued"/>
+      </group>
+    </layout>
+  </citation>
+
+  <bibliography hanging-indent="true" entry-spacing="1">
+    <layout delimiter=". ">
+      <text macro="author"/>
+      <text macro="issued" prefix="(" suffix=")"/>
+      <text macro="title"/>
+      <group delimiter=", ">
+        <text variable="container-title"/>
+        <text variable="volume"/>
+        <text variable="issue" prefix="(" suffix=")"/>
+      </group>
+      <text variable="page" prefix="pp. "/>
+      <text macro="publisher"/>
+    </layout>
+  </bibliography>
+</style>
